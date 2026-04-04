@@ -15,7 +15,7 @@ The soil HUD is a live overlay that shows nutrient levels for the field you are 
 
 ## Reading the HUD
 
-The HUD panel shows five rows:
+The HUD panel shows up to eight rows depending on which systems are enabled:
 
 ```
 Field 3
@@ -24,7 +24,12 @@ P  ██████░░░░  27 ppm   Fair
 K  █████████░  160 ppm  Good
 pH ████████░░  6.8      Good
 OM ████████░░  3.8 %    Fair
+W  ████░░░░░░  18       Low
+I  ██████░░░░  32       Med
+D  ███░░░░░░░  12       Low
 ```
+
+The last three rows (W = Weed, I = Pest/Insect, D = Disease) appear only when the respective settings are enabled.
 
 Each bar represents the internal 0–100 value scaled to display as agronomic PPM or real units:
 
@@ -40,6 +45,15 @@ Each bar represents the internal 0–100 value scaled to display as agronomic PP
 - **Good** — no action needed
 - **Fair** — monitor; consider fertilizing before the next crop
 - **Poor** — action needed; yield may be affected
+
+**Field health pressure tiers (Weed / Pest / Disease):**
+
+| Tier | Range | HUD color | Action |
+|------|-------|-----------|--------|
+| Low | 0–20 | Green | None needed |
+| Medium | 20–50 | Amber | Apply treatment soon |
+| High | 50–75 | Red | Yield being affected |
+| Peak | 75–100 | Red | Maximum yield penalty active |
 
 ---
 

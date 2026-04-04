@@ -21,6 +21,7 @@ Each row represents one field:
 | pH | Current pH, color-coded |
 | OM | Organic matter percentage |
 | Last Crop | Most recently harvested crop on this field |
+| Weed / Pest / Disease | Pressure scores (0–100) — shown when respective settings are on |
 | Recommendation | What this field needs most urgently |
 
 **Color coding:**
@@ -42,7 +43,10 @@ The recommendation is generated automatically from each field's current deficits
 - **Needs: K (Poor)** → apply potassium source (potash, slurry, digestate)
 - **Adjust pH (Poor)** → apply lime or liquid lime
 - **Increase OM (Poor)** → apply manure, compost, or chop straw
-- **Soil Health: Optimal** → all nutrients in good range
+- **Weed pressure high** → apply herbicide
+- **Pest pressure high** → apply insecticide
+- **Disease pressure high** → apply fungicide
+- **Soil Health: Optimal** → all nutrients and pressure scores in good range
 
 ---
 

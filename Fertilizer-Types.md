@@ -83,6 +83,19 @@ Adjust the application rate using **SF Rate Up / Rate Down** key bindings while 
 
 ---
 
+## Crop protection products
+
+Two products reduce field health pressure. They do not add nutrients.
+
+| Fill type | Effect | Duration | Notes |
+|-----------|--------|----------|-------|
+| Insecticide | Reduces pest pressure by 25 pts | Suppresses regrowth for 10 days | Liquid; accepted by all sprayers |
+| Fungicide | Reduces disease pressure by 20 pts | Suppresses regrowth for 12 days | Liquid; accepted by all sprayers |
+
+Both are available at shops when compatible sprayer equipment is installed.
+
+---
+
 ## Unknown / multifruit fill types
 
 Fertilizer types not listed above are not recognized and will have no effect on soil. If you are using a custom equipment mod that adds new fill types, open a [GitHub issue](https://github.com/TheCodingDad-TisonK/FS25_SoilFertilizer/issues) and we can add a profile for it.

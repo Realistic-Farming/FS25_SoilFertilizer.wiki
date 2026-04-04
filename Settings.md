@@ -16,7 +16,9 @@ In multiplayer, only the server admin (master user) can change settings. Other p
 | **Seasonal Effects** | On | Spring N boost (+0.03/day) and fall N loss (−0.02/day). |
 | **Rain Effects** | On | Rain leaches N, K, and P; slightly acidifies pH. |
 | **Plowing Bonus** | On | Deep plowing (>15 cm) mixes organic matter and gives a small OM boost. |
-| **Weed Pressure** | On | Tracks per-field weed density; applies yield penalties at harvest. |
+| **Weed Pressure** | On | Tracks per-field weed density; applies yield penalties at harvest. Apply herbicide to reduce. |
+| **Pest Pressure** | On | Tracks insect pest pressure per field. Grows daily, peaks in summer. Apply insecticide to reduce. Max yield penalty −20%. |
+| **Disease Pressure** | On | Tracks crop disease pressure per field. Driven by rain, peaks spring and fall. Apply fungicide to reduce. Max yield penalty −25%. |
 | **Fertilizer Costs** | On | Custom fertilizer types cost money to purchase. |
 | **Notifications** | On | In-game notifications for fertilizer application and harvest depletion events. |
 | **Auto-Rate Control** | On | Sprayer automatically adjusts application rate to target optimal nutrient levels. |

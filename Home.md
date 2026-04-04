@@ -11,7 +11,8 @@
 | [[Installation]] | How to install and verify the mod |
 | [[Getting Started]] | First steps — what to do in your first season |
 | [[Soil Nutrients]] | How N, P, K, pH, and Organic Matter work |
-| [[Fertilizer Types]] | Every fertilizer type, its nutrient profile, and when to use it |
+| [[Fertilizer Types]] | Every fertilizer type and crop protection product |
+| [[Field Health System]] | Weed, pest, and disease pressure — how they work and how to treat them |
 | [[HUD Guide]] | Reading the live soil HUD overlay |
 | [[Soil Report]] | The full farm soil report (K key) |
 | [[Settings]] | Every setting explained |
@@ -25,11 +26,12 @@
 
 ## Quick facts
 
-- **Current version:** 1.3.2.0
+- **Current version:** 1.4.0.0
 - **Multiplayer:** fully supported — server-authoritative settings, admin-only changes
 - **Dedicated server:** supported — HUD and GUI are disabled server-side, simulation runs normally
-- **PrecisionFarming:** compatible — run both at the same time, one fertilizer pass updates both
+- **PrecisionFarming:** compatible — both mods run independently, no conflicts
 - **Multifruit maps:** supported — unknown crops use a balanced fallback extraction rate
+- **Field Health System:** weed, pest, and disease pressure tracked per field — apply herbicide, insecticide, or fungicide to reduce
 - **Save compatibility:** soil data saved to `soilData.xml` in your savegame folder
 
 ---
