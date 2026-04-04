@@ -1,7 +1,39 @@
 # FS25_SoilFertilizer Wiki
 
-Welcome to the official wiki for the **Soil & Fertilizer** mod for Farming Simulator 25.
+**Realistic Soil & Fertilizer** adds per-field nutrient management to Farming Simulator 25. Every field on the map tracks Nitrogen (N), Phosphorus (P), Potassium (K), Organic Matter (OM), and pH independently. Crops deplete nutrients at harvest; fertilizer, manure, and lime restore them. Rain leaches nutrients, seasons shift nitrogen, and neglected fields slowly recover on their own.
+
+---
 
 ## Pages
 
-- [[Running with PrecisionFarming]] — How SoilFertilizer and PrecisionFarming coexist: one pass, two systems, no conflicts
+| Page | What it covers |
+|------|---------------|
+| [[Installation]] | How to install and verify the mod |
+| [[Getting Started]] | First steps — what to do in your first season |
+| [[Soil Nutrients]] | How N, P, K, pH, and Organic Matter work |
+| [[Fertilizer Types]] | Every fertilizer type, its nutrient profile, and when to use it |
+| [[HUD Guide]] | Reading the live soil HUD overlay |
+| [[Soil Report]] | The full farm soil report (K key) |
+| [[Settings]] | Every setting explained |
+| [[Multiplayer and Dedicated Servers]] | How the mod works in multiplayer |
+| [[Console Commands]] | Developer and admin console commands |
+| [[Running with PrecisionFarming]] | Using both mods together |
+| [[Multifruit Compatibility]] | Custom maps and non-base crops |
+| [[Troubleshooting]] | Common problems and fixes |
+
+---
+
+## Quick facts
+
+- **Current version:** 1.3.2.0
+- **Multiplayer:** fully supported — server-authoritative settings, admin-only changes
+- **Dedicated server:** supported — HUD and GUI are disabled server-side, simulation runs normally
+- **PrecisionFarming:** compatible — run both at the same time, one fertilizer pass updates both
+- **Multifruit maps:** supported — unknown crops use a balanced fallback extraction rate
+- **Save compatibility:** soil data saved to `soilData.xml` in your savegame folder
+
+---
+
+## Issue tracker
+
+Bugs and feature requests: [GitHub Issues](https://github.com/TheCodingDad-TisonK/FS25_SoilFertilizer/issues)
