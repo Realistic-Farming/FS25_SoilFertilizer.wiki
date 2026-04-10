@@ -46,14 +46,15 @@ Each bar represents the internal 0–100 value scaled to display as agronomic PP
 - **Fair** — monitor; consider fertilizing before the next crop
 - **Poor** — action needed; yield may be affected
 
+The overall status badge shown in the HUD title bar reflects the **worst value** across all tracked dimensions — N/P/K, pH, organic matter, and all three pressure scores. A field with optimal nutrients but high weed pressure will show **Poor**, not **Good**.
+
 **Field health pressure tiers (Weed / Pest / Disease):**
 
 | Tier | Range | HUD color | Action |
 |------|-------|-----------|--------|
-| Low | 0–20 | Green | None needed |
-| Medium | 20–50 | Amber | Apply treatment soon |
-| High | 50–75 | Red | Yield being affected |
-| Peak | 75–100 | Red | Maximum yield penalty active |
+| Low | 0–25% | 🟢 Green | None needed |
+| Moderate | 25–60% | 🟡 Yellow | Apply treatment soon |
+| High | 60–100% | 🔴 Red | Yield being affected |
 
 ---
 

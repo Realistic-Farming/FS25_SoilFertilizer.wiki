@@ -63,9 +63,9 @@ Penalties are applied at harvest and stack multiplicatively with nutrient defici
 
 ## Monitoring
 
-**HUD:** Weed (W), Pest (I), and Disease (D) rows appear at the bottom of the soil overlay when the respective settings are enabled. Color-coded green/amber/red by pressure tier.
+**HUD:** Weed (W), Pest (I), and Disease (D) rows appear at the bottom of the soil overlay when the respective settings are enabled. Color-coded by pressure level — green (0–25%), yellow (25–60%), red (60–100%).
 
-**Soil Report (K key):** Pressure scores shown per field. Fields above the medium threshold are flagged with a recommendation.
+**Soil Report (K key):** Pressure scores shown per field in the table. Click **►** on any row to see the full detail view with pressure level labels (Low / Moderate / High) and whether a protective treatment is currently active. Fields above the medium threshold are flagged in the recommendations summary.
 
 ---
 

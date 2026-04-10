@@ -26,7 +26,7 @@
 
 ## Quick facts
 
-- **Current version:** 1.4.0.0
+- **Current version:** 1.5.2.0
 - **Multiplayer:** fully supported — server-authoritative settings, admin-only changes
 - **Dedicated server:** supported — HUD and GUI are disabled server-side, simulation runs normally
 - **PrecisionFarming:** compatible — both mods run independently, no conflicts
