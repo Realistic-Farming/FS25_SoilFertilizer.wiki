@@ -88,6 +88,46 @@ The mod hooks `FSCareerMissionInfo:saveToXMLFile` to write `soilData.xml`. If sa
 
 ---
 
+### AI helper with "Buy fertilizer" — tank never fills / money not deducted
+
+**Fixed in v1.8.1.0.** If you are on an older version, update to v1.8.1.0 or later.
+
+The helper's BUY mode hook had a shifted function signature that prevented the intercept from ever firing — the helper would spray as if it had unlimited product, but no money was deducted and the fill level was never correctly tracked.
+
+If you see this on v1.8.1.0+, check:
+
+1. Confirm the AI job is set to "Buy" as the fertilizer source (not "Own supply")
+2. Check `log.txt` for any `BuyMode` or `addFillUnitFillLevel` error lines with `SoilDebug` enabled
+3. Open an issue with the helper type (vehicle + implement) — the backup path in the sprayer hook should catch all cases, but some unusual vehicle setups may need adjustment
+
+---
+
+### PDA "Owned Fields" filter shows all fields regardless
+
+**Fixed in v1.8.1.0.** Update to v1.8.1.0 or later.
+
+On older versions, the ownership check was comparing against the wrong ID type (field index vs farmland ID), so every field silently passed the filter. After updating, open the PDA (Shift+P), go to the Fields tab, and toggle the filter button in the footer bar — only fields you own should appear.
+
+---
+
+### PDA filter button label stuck / shows wrong text
+
+**Fixed in v1.8.1.0.** The footer button label now updates immediately when you toggle the filter.
+
+---
+
+### Log shows `attempt to call a nil value` in the update loop / simulation stops
+
+**Fixed in v1.8.1.0.** On older versions, if `NetworkEvents.lua` failed to load for any reason, three call sites in the update loop would throw a nil-call error and halt the simulation — nutrients would stop depleting and fertilizer effects would stop applying for the rest of the session.
+
+After updating, if you still see nil-call errors tagged `[Soil Fertilizer]` in the log:
+
+1. Run `soilStatus` to confirm the mod is fully initialized
+2. Check that `src/NetworkEvents.lua` is present in the mod zip (not corrupted)
+3. Look for any earlier Lua errors in `log.txt` that could interrupt the load sequence
+
+---
+
 ## Reporting a bug
 
 Please open an issue at [GitHub Issues](https://github.com/TheCodingDad-TisonK/FS25_SoilFertilizer/issues) and include:

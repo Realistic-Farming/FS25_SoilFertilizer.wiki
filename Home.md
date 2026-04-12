@@ -26,12 +26,13 @@
 
 ## Quick facts
 
-- **Current version:** 1.6.0.0
+- **Current version:** 1.8.1.0
 - **Multiplayer:** fully supported — server-authoritative settings, admin-only changes
 - **Dedicated server:** supported — HUD and GUI are disabled server-side, simulation runs normally
 - **PrecisionFarming:** compatible — both mods run independently, no conflicts
 - **Multifruit maps:** supported — unknown crops use a balanced fallback extraction rate
 - **Field Health System:** weed, pest, and disease pressure tracked per field — apply herbicide, insecticide, or fungicide to reduce
+- **PDA Soil Page:** press **Shift+P** in-game to open the full PDA with Soil Map info, Fields table, and Treatment Plan
 - **Save compatibility:** soil data saved to `soilData.xml` in your savegame folder
 
 ---

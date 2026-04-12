@@ -14,6 +14,7 @@ Type `soilfertility` for a quick list of all commands.
 | `soilStatus` | Show current mod status: enabled state, role (server/client), all settings |
 | `SoilShowSettings` | Print all current settings values |
 | `SoilFieldInfo <fieldId>` | Show full soil data for a specific field (e.g. `SoilFieldInfo 3`) |
+| `SoilFieldForecast <fieldId>` | Show urgency score and primary deficiency for a field — same ranking used by the Treatment Plan tab |
 
 ---
 
@@ -55,4 +56,4 @@ Type `soilfertility` for a quick list of all commands.
 
 - In multiplayer, setting commands only work if you are the server admin (master user) or running on the server console directly
 - Changes made via console in multiplayer are broadcast to all connected clients automatically
-- `SoilFieldInfo` works for any field ID — use the in-game map or `soilStatus` to find field IDs
+- `SoilFieldInfo` and `SoilFieldForecast` work for any field ID — use the in-game map or `soilStatus` to find field IDs

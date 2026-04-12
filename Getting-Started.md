@@ -18,9 +18,16 @@ Fields you have already saved in a previous session load their stored values ins
 
 Press **J** to toggle the soil HUD. The overlay shows N, P, K, pH, and OM for the field you are standing in or driving through. See [[HUD Guide]] for a full breakdown.
 
-## Step 2 — Check the soil report
+## Step 2 — Check your fields
 
-Press **K** to open the full farm soil report. This lists every field on your farm with its current nutrient levels, color-coded by status (Good / Fair / Poor). Use this to prioritize which fields need attention first.
+You have two ways to get a farm-wide overview:
+
+| Shortcut | What it opens |
+|----------|--------------|
+| **K** | Soil Report — quick read-only list of all fields, sorted by urgency |
+| **Shift+P** | PDA Soil Page — full dashboard with three tabs: Soil Map info, Fields table (click any row for field detail), and Treatment Plan with prioritised recommendations |
+
+Both give the same underlying data. The **K** report is faster to glance at; the **Shift+P PDA** is better for planning and filtering — you can switch between All Fields and Owned Fields and tap any row to open the detailed per-field breakdown.
 
 ## Step 3 — Fertilize fields
 
