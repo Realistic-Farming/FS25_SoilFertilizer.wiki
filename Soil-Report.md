@@ -88,6 +88,14 @@ Recommendations are generated from the full state of the field:
 
 ---
 
+## PDA Treatment Plan
+
+For a prioritised action list, open the PDA (**Shift+P**) and select the **Treatment Plan** tab. Fields are sorted by urgency with the primary deficiency identified for each. Click any row to open the per-field Treatment Prescription dialog with specific product recommendations.
+
+You can also reach the Treatment Plan tab directly from the in-game map sidebar by clicking the **Treatment Plan** button when a soil overlay layer is active.
+
+---
+
 ## Pagination
 
 The report shows 10 fields per page. Use **Previous** and **Next** to navigate. The page indicator shows `Fields X–Y of Z | Page A of B`.

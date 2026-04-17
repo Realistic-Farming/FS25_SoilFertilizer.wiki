@@ -25,10 +25,10 @@ You have two ways to get a farm-wide overview:
 | Shortcut | What it opens |
 |----------|--------------|
 | **K** | Soil Report — quick read-only list of all fields, sorted by urgency |
-| **Shift+P** | PDA Soil Page — full dashboard with three tabs: Soil Map info, Fields table (click any row for field detail), and Treatment Plan with prioritised recommendations |
+| **Shift+P** | PDA Soil Page — two tabs: **Farm Overview** (full field list, click any row for detail) and **Treatment Plan** (urgency-sorted list of fields needing attention) |
 
 Both give the same underlying data. The **K** report is faster to glance at; the **Shift+P PDA** is better for planning and filtering — you can switch between All Fields and Owned Fields and tap any row to open the detailed per-field breakdown.
-
+The **Soil Map overlay** lives in the native PDA Map (ESC → Map). Use the sidebar to select and cycle layers (Nitrogen, Phosphorus, pH, etc.).
 ## Step 3 — Fertilize fields
 
 Apply fertilizer with any standard sprayer or spreader. The mod recognizes all base-game fertilizer types as well as 9 custom types (liquid nitrogen, MAP, potash, etc.). Each type restores different nutrients — see [[Fertilizer Types]] for profiles.
