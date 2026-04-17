@@ -1,66 +1,83 @@
 # Settings
 
-Open settings via **ESC → Settings → Soil & Fertilizer** (in-game menu).
-
-In multiplayer, only the server admin (master user) can change settings. Other players can view but not edit. Settings are server-authoritative and sync to all clients automatically.
+Settings are split across two locations.
 
 ---
 
-## Simulation settings (server-controlled)
+## ESC → Settings → Game Settings → Soil & Fertilizer
+
+Three core settings live in the vanilla settings page for quick access:
 
 | Setting | Default | Description |
 |---------|---------|-------------|
-| **Enable Mod** | On | Master switch. Disabling stops all depletion and restoration but keeps saved data intact. |
-| **Fertility System** | On | Enables/disables nutrient depletion at harvest and fertilizer restoration. |
-| **Nutrient Cycles** | On | Enables/disables rain leaching and seasonal nitrogen effects. |
-| **Seasonal Effects** | On | Spring N boost (+0.03/day) and fall N loss (−0.02/day). |
-| **Rain Effects** | On | Rain leaches N, K, and P; slightly acidifies pH. |
-| **Plowing Bonus** | On | Deep plowing (>15 cm) mixes organic matter and gives a small OM boost. |
-| **Weed Pressure** | On | Tracks per-field weed density; applies yield penalties at harvest. Apply herbicide to reduce. |
-| **Pest Pressure** | On | Tracks insect pest pressure per field. Grows daily, peaks in summer. Apply insecticide to reduce. Max yield penalty −20%. |
-| **Disease Pressure** | On | Tracks crop disease pressure per field. Driven by rain, peaks spring and fall. Apply fungicide to reduce. Max yield penalty −25%. |
-| **Fertilizer Costs** | On | Custom fertilizer types cost money to purchase. |
-| **Notifications** | On | In-game notifications for fertilizer application and harvest depletion events. |
-| **Auto-Rate Control** | On | Sprayer automatically adjusts application rate to target optimal nutrient levels. |
-| **Difficulty** | Realistic | Controls depletion and restoration multiplier (see below). |
+| **Enable Mod** | On | Master switch — disabling stops all simulation but keeps saved data intact |
+| **Notifications** | On | Pop-up alerts when fields reach critically low nutrient levels |
+| **Debug Mode** | Off | Writes verbose diagnostic output to the game log |
 
 ---
 
-## Difficulty levels
+## SHIFT+O — Full Settings Panel
+
+Press **`Shift+O`** anywhere in-game (on foot or in a vehicle) to open the custom settings panel. Settings are grouped into three categories.
+
+### 🌱 Simulation
+
+Controls the core soil simulation. These settings are **server-authoritative** in multiplayer — only the server admin can change them.
+
+| Setting | Default | Description |
+|---------|---------|-------------|
+| **Fertility System** | On | Enables nutrient depletion at harvest and fertilizer restoration |
+| **Nutrient Cycles** | On | Enables rain leaching and seasonal nitrogen effects |
+| **Fertilizer Costs** | On | Custom fertilizer types cost money to purchase |
+| **Seasonal Effects** | On | Spring N boost (+0.03/day) and fall N loss (−0.02/day) |
+| **Rain Effects** | On | Rain leaches N and K; slightly acidifies pH over time |
+| **Plowing Bonus** | On | Deep plowing mixes organic matter and gives a small OM/pH boost |
+| **Weed Pressure** | On | Tracks per-field weed density; apply herbicide to reduce (max −30% yield) |
+| **Pest Pressure** | On | Tracks insect pressure; apply insecticide to reduce (max −20% yield) |
+| **Disease Pressure** | On | Tracks fungal disease; apply fungicide to reduce (max −25% yield) |
+| **Crop Rotation** | On | Enables legume nitrogen bonus and mono-crop fatigue multiplier |
+| **Imperial Units** | Off | Shows sprayer rates in gal/ac and lb/ac instead of L/ha and kg/ha |
+| **Difficulty** | Realistic | Scales all depletion and restoration rates (see below) |
+
+#### Difficulty levels
 
 | Level | Multiplier | Effect |
 |-------|-----------|--------|
-| Simple | 0.7× | 30% less depletion per harvest; easier for new players |
+| Simple | 0.7× | 30% less depletion — easier for new players |
 | Realistic | 1.0× | Balanced; calibrated to real-world agricultural rates |
-| Hardcore | 1.5× | 50% more depletion; intensive soil management required |
+| Hardcore | 1.5× | 50% more depletion — intensive soil management required |
 
 ---
 
-## HUD settings (per-player, not synced)
+### 🖥️ Display / HUD
 
-Each player controls their own HUD appearance independently. These settings are not sent to the server.
+Controls what appears on screen. These settings are **per-player** and never synced to the server — each player can customise their own view independently.
 
 | Setting | Default | Options |
 |---------|---------|---------|
-| **Show HUD** | On | On / Off |
+| **HUD Enabled** | On | Show or hide the soil overlay |
 | **HUD Position** | Top Right | Top Right · Top Left · Bottom Right · Bottom Left · Center Right · Custom |
 | **Color Theme** | Green | Green · Blue · Amber · Mono |
-| **Font Size** | Medium | Small · Medium · Large |
 | **Transparency** | Medium (70%) | Clear 25% · Light 50% · Medium 70% · Dark 85% · Solid 100% |
-| **Imperial Units** | On | On (gal/ac, lb/ac) / Off (L/ha, kg/ha) |
+| **Font Size** | Medium | Small · Medium · Large |
+| **Auto Rate Control** | On | Sprayer rate auto-adjusts toward the target rate for the current product |
 
 ---
 
-## Sprayer application rate
+### 🗺️ Map
 
-While driving a sprayer or spreader, adjust the application rate with:
+Controls the nutrient overlay on the PDA map.
 
-| Action | Key binding (default) |
-|--------|-----------------------|
-| Rate Up | SF Rate Up |
-| Rate Down | SF Rate Down |
-| Toggle Auto-Rate | SF Toggle Auto |
+| Setting | Default | Options |
+|---------|---------|---------|
+| **Active Map Layer** | Nitrogen | Nitrogen · Phosphorus · Potassium · pH · Organic Matter · Weed · Pest · Disease |
 
-20 rate steps are available from 0.10× to 2.00× the base rate. Rates above 1.25× risk fertilizer burn; rates at or above 1.50× guarantee burn on every application.
+Select which nutrient layer is drawn over the PDA map when you open the Map tab (ESC → Map).
 
-The HUD displays the current rate in real-world units (gal/ac or L/ha) based on the loaded fill type.
+---
+
+## Multiplayer notes
+
+- **Server-authoritative settings** (all Simulation settings): only the server admin (master user) can change these. Non-admin players can view the values but controls are locked.
+- **Local settings** (Display/HUD, Map): each player controls their own view. Not sent to or from the server.
+- Settings sync automatically — joining players receive the current server settings on load.
