@@ -19,7 +19,7 @@ The mod is fully multiplayer-compatible. All soil simulation runs on the server;
 
 - Only the **server admin (master user)** can change simulation settings (difficulty, nutrient cycles, rain effects, etc.)
 - Non-admin players can view settings but cannot change them
-- When an admin changes a setting, it syncs to all connected clients instantly
+- When an admin changes a setting, it syncs instantly to **all** connected clients — including the admin's own panel
 - HUD display settings (position, color theme, font size, transparency) are per-player and never synced
 
 ---
@@ -29,7 +29,7 @@ The mod is fully multiplayer-compatible. All soil simulation runs on the server;
 When a client connects, the mod automatically requests a full sync from the server:
 
 1. Client sends a sync request after mission load
-2. Server responds with all settings + all field data
+2. Server responds with all settings + all field data (streamed in batches of 32 fields to avoid freezes on large maps)
 3. If the server's soil system is still initializing, the client retries up to 3 times (5-second intervals)
 
 This means it is safe to join mid-game or even immediately after the server starts — the retry handler covers any race conditions.
@@ -43,7 +43,7 @@ Dedicated servers run the full soil simulation without any GUI or HUD overhead:
 - No settings UI is created server-side
 - No HUD or soil report dialog is instantiated
 - Console commands still work for server admins (see [[Console Commands]])
-- Soil data saves normally with the savegame
+- Soil data **and settings** save and reload correctly across server restarts
 
 **Changing settings on a dedicated server:**
 
@@ -58,6 +58,8 @@ SoilShowSettings
 
 Changes made via console on a dedicated server broadcast to all connected clients automatically.
 
+Alternatively, connect as an admin via a client and use the **Shift+O → Admin** panel — changes are synced to all clients including the server.
+
 ---
 
 ## Data saved server-side only
@@ -69,4 +71,3 @@ In multiplayer, only the server writes `soilData.xml`. Clients do not save soil 
 ## Known limitations
 
 - If the server crashes mid-session and clients reconnect, the soil data reflects the last auto-save point (same behavior as any other game data)
-- Weed pressure is tracked server-side but is reset to 0 on the receiving client during full sync (weed pressure network sync is planned for a future version with the full Weed Pressure System)

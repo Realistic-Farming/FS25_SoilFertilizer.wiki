@@ -136,3 +136,31 @@ Please open an issue at [GitHub Issues](https://github.com/TheCodingDad-TisonK/F
 - Mod version (visible in Mod Manager)
 - Singleplayer or multiplayer
 - Steps to reproduce
+
+---
+
+### Admin settings reset to defaults after dedicated server restart
+
+**Fixed in v1.9.9.3.** On older versions, settings were loaded before the savegame directory was available on dedicated servers, so the load always failed silently and fell back to defaults.
+
+After updating, settings persist correctly across server restarts. If you still see defaults after restarting:
+
+1. Make sure your server is running v1.9.9.3 or later
+2. Change at least one setting from the Admin panel or console — this triggers a fresh save to the correct path
+3. Restart and confirm settings persist with `SoilShowSettings`
+
+---
+
+### Admin changes a setting but their own settings panel does not update
+
+**Fixed in v1.9.9.3.** On older versions, the setting change broadcast excluded the admin's own connection, so the admin's panel stayed out of sync while all other clients updated correctly.
+
+After updating, the admin's panel refreshes on every setting change alongside all other clients.
+
+---
+
+### Large map: game freezes or crashes when a client joins
+
+**Fixed in v1.9.9.1.** On older versions, the server sent all field data in a single blocking network packet on client join. On maps with 255+ fields this exceeded the packet budget and caused the join to hang or crash.
+
+As of v1.9.9.1, field data is streamed to the joining client in batches of 32 fields across multiple frames. The settings handshake is sent immediately so the client retry timer is cancelled right away.
