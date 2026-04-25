@@ -27,7 +27,7 @@
 
 ## Quick facts
 
-- **Current version:** 2.0.0.0
+- **Current version:** 2.0.2.0
 - **Multiplayer:** fully supported — server-authoritative settings, admin-only changes
 - **Dedicated server:** supported — HUD and GUI are disabled server-side, simulation runs normally
 - **PrecisionFarming:** compatible — both mods run independently; **See-and-Spray integration** bridges our weed tracking into PF's nozzle activation logic when both are installed
