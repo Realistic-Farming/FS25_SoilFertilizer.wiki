@@ -56,9 +56,31 @@ SoilFertilizer does not read from PrecisionFarming's soil layer by design:
 
 ---
 
+### See-and-Spray Integration (v2.0+)
+
+When Precision Farming's **See-and-Spray** nozzles are active, SoilFertilizer now bridges its weed tracking data into the nozzle activation decision.
+
+**How it works:**
+
+1. PF's See-and-Spray checks each nozzle position against its own weed density map. If no native weeds are detected in that spot, PF would deactivate the nozzle.
+2. Before the nozzle deactivates, SoilFertilizer checks our own `weedPressure` value for the field at that position.
+3. If our weed pressure is **20% or higher**, the nozzle is kept active — herbicide continues to flow even where PF sees no weeds.
+
+**When this matters:**
+
+PF's native weed detection reads a pixel-resolution density map. Our weed pressure is a whole-field value (0–100%). If you've been skipping herbicide for several seasons and the field's weed pressure has built up, the integration ensures See-and-Spray reflects that reality rather than ignoring it.
+
+**Safety guards:**
+
+- If Precision Farming is not installed, the integration file has a no-op exit at source time
+- If PF is installed but the nozzle spec is not active, the integration does nothing
+- The check only runs for HERBICIDE fill type — insecticide and fungicide are unaffected
+
+---
+
 ### Summary
 
-Running both is supported and common. They complement each other: PF gives you spatial precision, SoilFertilizer gives you nutrient chemistry depth. One fertilizer pass, two systems updated, no conflicts.
+Running both is supported and common. They complement each other: PF gives you spatial precision, SoilFertilizer gives you nutrient chemistry depth. One fertilizer pass, two systems updated, no conflicts. The See-and-Spray bridge adds a third axis of cooperation — our field-level weed history feeding into PF's per-nozzle decision.
 
 If you find a specific case where the two mods produce contradictory advice, open an issue with your log and we will look at it.
 

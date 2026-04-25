@@ -1,4 +1,4 @@
-# HUD Guide
+﻿# HUD Guide
 
 The soil HUD is a live overlay that shows nutrient levels for the field you are currently standing in or driving through.
 
@@ -15,7 +15,7 @@ The soil HUD is a live overlay that shows nutrient levels for the field you are 
 
 ## Reading the HUD
 
-The HUD panel shows up to eight rows depending on which systems are enabled:
+The HUD panel shows rows depending on which systems are enabled and what is happening on the current field:
 
 ```
 Field 3
@@ -29,7 +29,12 @@ I  ██████░░░░  32       Med
 D  ███░░░░░░░  12       Low
 ```
 
-The last three rows (W = Weed, I = Pest/Insect, D = Disease) appear only when the respective settings are enabled.
+The pressure rows (W = Weed, I = Pest/Insect, D = Disease) appear only when the respective settings are enabled.
+
+Two additional contextual rows may appear below these:
+
+- **`Coverage: X% / 70% min`** - visible while a sprayer is active on a field. Shows how much of the field area has been covered in the current application pass. The fully-treated notification only fires once coverage reaches 70%.
+- **`Compaction: X%`** - visible when soil compaction is above 0% and the compaction setting is enabled. Colour-coded: green (< 20%), amber (20-60%), red (> 60%). See [[Soil Compaction]] for details.
 
 Each bar represents the internal 0–100 value scaled to display as agronomic PPM or real units:
 
@@ -85,7 +90,7 @@ Five position presets are available in Settings:
 | Center Right | |
 | Custom | Drag the panel with right-click |
 
-Right-click the HUD panel to enter edit mode and drag it anywhere on screen. Position is saved per-player and is not synced in multiplayer.
+The drag action (`SF_HUD_DRAG`, default: Right Mouse Button) is now a proper FS25 input action and can be rebound in the standard **FS25 key bindings menu** (ESC → Settings → Controls). Activate it while hovering over the HUD panel to enter edit mode and drag it anywhere on screen. Position is saved per-player and is not synced in multiplayer.
 
 ---
 

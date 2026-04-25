@@ -36,6 +36,7 @@ Controls the core soil simulation. These settings are **server-authoritative** i
 | **Pest Pressure** | On | Tracks insect pressure; apply insecticide to reduce (max −20% yield) |
 | **Disease Pressure** | On | Tracks fungal disease; apply fungicide to reduce (max −25% yield) |
 | **Crop Rotation** | On | Enables legume nitrogen bonus and mono-crop fatigue multiplier |
+| **Soil Compaction** | On | Heavy vehicles (≥ 8 t total) compact soil; accumulates 0–100% per field with up to 20% nutrient penalty at max |
 | **Imperial Units** | Off | Shows sprayer rates in gal/ac and lb/ac instead of L/ha and kg/ha |
 | **Difficulty** | Realistic | Scales all depletion and restoration rates (see below) |
 
@@ -70,9 +71,10 @@ Controls the nutrient overlay on the PDA map.
 
 | Setting | Default | Options |
 |---------|---------|---------|
-| **Active Map Layer** | Nitrogen | Nitrogen · Phosphorus · Potassium · pH · Organic Matter · Weed · Pest · Disease |
+| **Active Map Layer** | Nitrogen | Nitrogen · Phosphorus · Potassium · pH · Organic Matter · Urgency · Weed · Pest · Disease · Compaction |
+| **Overlay Density** | Medium | Low (8k) · Medium (20k) · High (40k) — reduce if the map causes frame drops |
 
-Select which nutrient layer is drawn over the PDA map when you open the Map tab (ESC → Map).
+Select which layer is drawn over the PDA map. **Compaction** (layer 10) shows field compaction from 0–100% in a dark brown/orange colour scale — green is low, red is high.
 
 ---
 

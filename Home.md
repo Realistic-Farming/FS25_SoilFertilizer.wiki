@@ -18,7 +18,8 @@
 | [[Settings]] | Every setting explained |
 | [[Multiplayer and Dedicated Servers]] | How the mod works in multiplayer |
 | [[Console Commands]] | Developer and admin console commands |
-| [[Running with PrecisionFarming]] | Using both mods together |
+| [[Soil Compaction]] | How heavy equipment compacts soil and how to fix it |
+| [[Running with PrecisionFarming]] | Using both mods together — including the See-and-Spray bridge |
 | [[Multifruit Compatibility]] | Custom maps and non-base crops |
 | [[Troubleshooting]] | Common problems and fixes |
 
@@ -26,14 +27,16 @@
 
 ## Quick facts
 
-- **Current version:** 1.9.9.3
+- **Current version:** 2.0.0.0
 - **Multiplayer:** fully supported — server-authoritative settings, admin-only changes
 - **Dedicated server:** supported — HUD and GUI are disabled server-side, simulation runs normally
-- **PrecisionFarming:** compatible — both mods run independently, no conflicts
+- **PrecisionFarming:** compatible — both mods run independently; **See-and-Spray integration** bridges our weed tracking into PF's nozzle activation logic when both are installed
 - **Multifruit maps:** supported — unknown crops use a balanced fallback extraction rate
 - **Field Health System:** weed, pest, and disease pressure tracked per field — apply herbicide, insecticide, or fungicide to reduce
+- **Soil Compaction:** vehicles ≥ 8 t compact soil (0–100%), capped at 20% nutrient penalty; subsoiler reduces by 15% per pass — see [[Soil Compaction]]
+- **Coverage Tracking:** sprayer tracks per-cell coverage; fully-treated notification requires ≥ 70% field coverage
 - **PDA Soil Page:** press **Shift+P** in-game to open the PDA with Farm Overview and Treatment Plan tabs
-- **Soil Map overlay:** press **ESC → Map** and use the sidebar to toggle and cycle overlay layers
+- **Soil Map overlay:** press **ESC → Map** and use the sidebar to toggle and cycle overlay layers (10 layers including Compaction)
 - **Save compatibility:** soil data saved to `soilData.xml` in your savegame folder
 
 ---
