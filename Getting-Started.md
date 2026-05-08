@@ -55,5 +55,5 @@ The mod ships with three difficulty levels, adjustable in Settings (ESC → Sett
 
 ## What you do NOT need to do
 
-- You do not need to fertilize twice if you are also running PrecisionFarming — one pass updates both mods. See [[Running with PrecisionFarming]].
+
 - Soil data saves automatically with your savegame — no manual export required.
