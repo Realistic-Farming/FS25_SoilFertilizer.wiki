@@ -24,17 +24,21 @@ P  ██████░░░░  27 ppm   Fair
 K  █████████░  160 ppm  Good
 pH ████████░░  6.8      Good
 OM ████████░░  3.8 %    Fair
-W  ████░░░░░░  18       Low
-I  ██████░░░░  32       Med
-D  ███░░░░░░░  12       Low
+W  ████░░░░░░  18%      Low
+I  ██████░░░░  32%      Med
+D  ███░░░░░░░  12%      Low
+Coverage: 45% / 70% min
+Compaction: 12%
+Yield ~-8%
 ```
 
-The pressure rows (W = Weed, I = Pest/Insect, D = Disease) appear only when the respective settings are enabled.
+The pressure rows (W = Weed, I = Pest/Insect, D = Disease) appear only when the respective settings are enabled. As of v2.2.5.0, the percentage values on weed/pest/disease rows are correctly left-aligned after their bar — an alignment issue that caused them to appear offset by one row is fixed.
 
-Two additional contextual rows may appear below these:
+Additional contextual rows may appear below the pressure rows:
 
-- **`Coverage: X% / 70% min`** - visible while a sprayer is active on a field. Shows how much of the field area has been covered in the current application pass. The fully-treated notification only fires once coverage reaches 70%.
-- **`Compaction: X%`** - visible when soil compaction is above 0% and the compaction setting is enabled. Colour-coded: green (< 20%), amber (20-60%), red (> 60%). See [[Soil Compaction]] for details.
+- **`Coverage: X% / 70% min`** — visible while a sprayer is active on a field. Shows how much of the field area has been covered in the current application pass. The fully-treated notification only fires once coverage reaches 70%.
+- **`Compaction: X%`** — visible when soil compaction is above 0% and the compaction setting is enabled. Colour-coded: green (< 20%), amber (20–60%), red (> 60%). See [[Soil Compaction]] for details.
+- **`Yield ~-X%`** — when standing in a field with a growing crop, shows the estimated harvest penalty based on current nutrient levels and all active pressure scores. This is not a warning display — it is exactly what the combine will collect.
 
 Each bar represents the internal 0–100 value scaled to display as agronomic PPM or real units:
 

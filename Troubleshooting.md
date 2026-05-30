@@ -128,6 +128,32 @@ After updating, if you still see nil-call errors tagged `[Soil Fertilizer]` in t
 
 ---
 
+### Mod disables itself on load
+
+**Cause:** Precision Farming (FS25_precisionFarming) was detected as active in the mod manager.
+
+This mod is **not compatible with Precision Farming**. When PF is detected as active, this mod automatically disables itself at startup and shows an on-screen dialog explaining why. This is intentional behavior to prevent data corruption.
+
+**Solution:**
+1. Open the mod manager (ESC → Mods)
+2. Disable FS25_precisionFarming
+3. Restart the game or reload the save
+
+If you have PF installed but disabled in the mod manager, this mod will run normally. The detection only triggers when PF is actively enabled.
+
+---
+
+### Version dialog doesn't appear on load
+
+**Fixed in v2.2.5.0.** On older versions, there were two causes:
+
+1. If the mod had been previously disabled (via the Enable Mod toggle), the version dialog would not appear even after re-enabling. Fixed.
+2. If a crash occurred during mod initialization, the dialog was suppressed along with any other startup UI. Fixed — the dialog now appears independently of init errors.
+
+After updating to v2.2.5.0, the dialog will appear on the next load. If it still does not appear, check `log.txt` for `[Soil Fertilizer]` error lines.
+
+---
+
 ## Reporting a bug
 
 Please open an issue at [GitHub Issues](https://github.com/TheCodingDad-TisonK/FS25_SoilFertilizer/issues) and include:

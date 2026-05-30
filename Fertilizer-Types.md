@@ -1,12 +1,12 @@
 # Fertilizer Types
 
-The mod recognizes all base-game fertilizer types plus 9 custom types. Each type has a different nutrient profile applied per 1,000 litres of product.
+The mod recognizes all base-game fertilizer types plus 25+ custom types. Each type has a different nutrient profile applied per 1,000 litres of product.
 
-All custom fertilizer types (UAN-32, MAP, potash, etc.) are available for purchase as big bags (10,000 L each) at in-game shops when compatible equipment mods are installed.
+Custom liquid fertilizers are available as purchasable IBC liquid tanks at in-game shops. Custom dry/solid fertilizers are available as purchasable big bags (1,000–10,000 L) at in-game shops.
 
 ---
 
-## Base game types
+## Base game types (always available)
 
 | Fill type | N | P | K | pH | OM | Best use |
 |-----------|---|---|---|----|----|----------|
@@ -19,54 +19,74 @@ All custom fertilizer types (UAN-32, MAP, potash, etc.) are available for purcha
 
 ---
 
-## Nitrogen sources (custom)
+## Custom liquid fertilizers (purchasable IBC tanks in shop)
+
+### Nitrogen sources
 
 | Fill type | N | P | K | Notes |
 |-----------|---|---|---|-------|
 | UAN-32 | 0.87 | 0 | 0 | 32-0-0 liquid; efficient high-N application |
 | UAN-28 | 0.76 | 0 | 0 | 28-0-0 liquid; slightly lower concentration |
 | Anhydrous Ammonia | 1.00 | 0 | 0 | 82-0-0; highest N per litre |
-| AMS | 0.46 | 0 | 0 | 21-0-0-24S ammonium sulfate; dry |
-| Urea | 0.95 | 0 | 0 | 46-0-0 dry granular |
+| Liquid Urea | 0.95 | 0 | 0 | Dissolved urea for sprayer application |
+| Liquid AMS | 0.46 | 0 | 0 | Liquid ammonium sulphate |
+
+### Phosphorus & potassium sources
+
+| Fill type | N | P | K | Notes |
+|-----------|---|---|---|-------|
+| Starter 10-34-0 | 0.27 | 0.68 | 0.18 | High-P in-furrow starter |
+| Liquid MAP | 0.30 | 1.41 | 0 | Liquid MAP equivalent; highest P per litre |
+| Liquid DAP | 0.49 | 1.26 | 0 | Liquid DAP equivalent |
+| Liquid Potash | 0 | 0 | 1.63 | Dissolved potassium for sprayers |
+
+### Crop protection (liquid)
+
+| Fill type | Effect | Notes |
+|-----------|--------|-------|
+| Insecticide | Reduces pest pressure | Liquid; accepted by all sprayers |
+| Fungicide | Reduces disease pressure | Liquid; accepted by all sprayers |
+| Liquid Lime | +pH (raises pH via sprayer) | Alternative to dry lime |
 
 ---
 
-## Phosphorus & potassium sources (custom)
+## Custom dry/solid fertilizers (purchasable big bags in shop)
+
+### Nitrogen sources
+
+| Fill type | N | P | K | Notes |
+|-----------|---|---|---|-------|
+| Urea | 0.95 | 0 | 0 | 46-0-0 dry granular |
+| AMS | 0.46 | 0 | 0 | 21-0-0-24S ammonium sulphate |
+
+### Phosphorus & potassium sources
 
 | Fill type | N | P | K | Notes |
 |-----------|---|---|---|-------|
 | MAP | 0.30 | 1.41 | 0 | 11-52-0; highest P per litre |
 | DAP | 0.49 | 1.26 | 0 | 18-46-0; high P with some N |
 | Potash | 0 | 0 | 1.63 | 0-0-60 muriate of potash; K only |
+| Polifoska 6-20-30 | compound | +4N | +21P | +50K ppm/ha @ 250 kg/ha — compound NPK |
 
----
-
-## Starter fertilizer (custom)
-
-| Fill type | N | P | K | Notes |
-|-----------|---|---|---|-------|
-| Starter | 0.27 | 0.68 | 0.18 | 10-34-0 equivalent; high-P in-furrow starter |
-
----
-
-## Organic & slow-release (custom)
+### Organic & slow-release
 
 | Fill type | N | P | K | OM | Notes |
 |-----------|---|---|---|-----|-------|
 | Compost | 0.08 | 0.05 | 0.06 | +0.12 | Strong OM builder; low N |
-| Biosolids | 0.28 | 0.22 | 0.08 | +0.07 | High N+P organic |
-| Chicken Litter | 0.35 | 0.29 | 0.18 | +0.08 | Balanced organic; high N+P |
-| Pelletized Manure | 0.65 | 0.45 | 0.55 | +0.08 | Concentrated balanced organic |
+| Biosolids | 0.28 | 0.22 | 0.08 | +0.07 | Municipal organic N+P amendment |
+| Chicken Manure | 0.35 | 0.29 | 0.18 | +0.08 | Concentrated poultry litter |
+| Pelletized Manure | 0.65 | 0.45 | 0.55 | +0.08 | Dense balanced organic NPK |
 
----
+### pH adjustment
 
-## pH adjustment (custom)
+| Fill type | pH effect | OM | Notes |
+|-----------|-----------|-----|-------|
+| Lime (base game) | +0.4 | — | Strongest per-litre pH correction |
+| Liquid Lime | +0.3 | — | Slightly weaker per volume than dry |
+| Gypsum | −0.10 | +low | Lowers pH; corrects alkaline soil; minor OM gain |
 
-| Fill type | pH effect | Notes |
-|-----------|-----------|-------|
-| Lime (base game) | +0.4 | Strongest per-litre pH correction |
-| Liquid Lime | +0.3 | Slightly weaker per volume than dry |
-| Gypsum | +0.1 / +0.01 OM | Stabilizes pH, minor OM benefit |
+> [!NOTE]
+> Gypsum **lowers** pH — use it for alkaline fields (pH > 7.5). Lime **raises** pH — use it for acidic fields (pH < 6.0).
 
 ---
 
@@ -85,14 +105,15 @@ Adjust the application rate using **SF Rate Up / Rate Down** key bindings while 
 
 ## Crop protection products
 
-Two products reduce field health pressure. They do not add nutrients.
+Three products reduce field health pressure. They do not add nutrients.
 
-| Fill type | Effect | Duration | Notes |
-|-----------|--------|----------|-------|
-| Insecticide | Reduces pest pressure by 25 pts | Suppresses regrowth for 10 days | Liquid; accepted by all sprayers |
-| Fungicide | Reduces disease pressure by 20 pts | Suppresses regrowth for 12 days | Liquid; accepted by all sprayers |
+| Fill type | Effect | Notes |
+|-----------|--------|-------|
+| Herbicide | Reduces weed pressure | Liquid or spray; also clears weed density on application |
+| Insecticide | Reduces pest pressure | Liquid; accepted by all liquid sprayers |
+| Fungicide | Reduces disease pressure | Liquid; accepted by all liquid sprayers |
 
-Both are available at shops when compatible sprayer equipment is installed.
+See [[Field Health System]] for details on pressure scores, penalties, and recovery rates.
 
 ---
 

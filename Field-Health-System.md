@@ -9,7 +9,7 @@ Three pressure scores (0–100) track biological threats to each field independe
 | Pressure | Driven by | Max yield penalty | Resets naturally |
 |----------|-----------|-------------------|-----------------|
 | **Weed** | Grows daily when untreated | −30% | Any tillage or plowing resets to 0 |
-| **Pest** | Daily growth, peaks in summer | −20% | Harvest disperses population (resets to 30%) |
+| **Pest** | Daily growth, peaks in summer | −30% | Harvest disperses population (resets to 30%) |
 | **Disease** | Rain is the primary driver | −25% | 3+ consecutive dry days cause decay |
 
 ---
@@ -18,7 +18,7 @@ Three pressure scores (0–100) track biological threats to each field independe
 
 Weed pressure builds steadily on any field that is not tilled or treated. It peaks in summer and is affected by crop type — some crops naturally suppress weeds more than others.
 
-**Treatment:** Apply `HERBICIDE` with a sprayer. A single application reduces pressure and suppresses regrowth for several days.
+**Treatment:** Apply `HERBICIDE` with a sprayer. A single application reduces pressure and suppresses regrowth for several days. As of v2.2.5.0, partial herbicide applications no longer cause the weed bar to oscillate — the same-day sticky fix ensures that a partial-field pass holds the reduced pressure level until the next game day.
 
 **Natural reset:** Any tillage operation (cultivating, plowing, mulching) resets weed pressure to zero.
 
@@ -57,7 +57,7 @@ Penalties are applied at harvest and stack multiplicatively with nutrient defici
 | Low | 0–20 | 0% | 0% | 0% |
 | Medium | 20–50 | −10% | −5% | −5% |
 | High | 50–75 | −20% | −12% | −15% |
-| Peak | 75–100 | −30% | −20% | −25% |
+| Peak | 75–100 | −30% | −30% | −25% |
 
 ---
 

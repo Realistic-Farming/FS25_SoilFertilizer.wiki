@@ -6,9 +6,9 @@ When you load a career with the mod active, every field starts with slightly dep
 
 | Nutrient | Starting value | Scale |
 |----------|---------------|-------|
-| Nitrogen (N) | 40 | 0–100 |
-| Phosphorus (P) | 30 | 0–100 |
-| Potassium (K) | 35 | 0–100 |
+| Nitrogen (N) | 50 | 0–100 |
+| Phosphorus (P) | 33 | 0–100 |
+| Potassium (K) | 38 | 0–100 |
 | Organic Matter | 3.5 | 0–10 |
 | pH | 6.0 | 5.0–7.5 |
 
@@ -28,10 +28,12 @@ You have two ways to get a farm-wide overview:
 | **Shift+P** | PDA Soil Page — two tabs: **Farm Overview** (full field list, click any row for detail) and **Treatment Plan** (urgency-sorted list of fields needing attention) |
 
 Both give the same underlying data. The **K** report is faster to glance at; the **Shift+P PDA** is better for planning and filtering — you can switch between All Fields and Owned Fields and tap any row to open the detailed per-field breakdown.
+
 The **Soil Map overlay** lives in the native PDA Map (ESC → Map). Use the sidebar to select and cycle layers (Nitrogen, Phosphorus, pH, etc.).
+
 ## Step 3 — Fertilize fields
 
-Apply fertilizer with any standard sprayer or spreader. The mod recognizes all base-game fertilizer types as well as 9 custom types (liquid nitrogen, MAP, potash, etc.). Each type restores different nutrients — see [[Fertilizer Types]] for profiles.
+Apply fertilizer with any standard sprayer or spreader. The mod recognizes all base-game fertilizer types as well as 25+ custom types (liquid nitrogen, MAP, potash, etc.). Each type restores different nutrients — see [[Fertilizer Types]] for profiles.
 
 **Rules of thumb for your first season:**
 - Fields showing **Poor** nitrogen → apply liquid fertilizer or manure
@@ -54,6 +56,5 @@ The mod ships with three difficulty levels, adjustable in Settings (ESC → Sett
 | Hardcore | 1.5× | Intensive soil management focus |
 
 ## What you do NOT need to do
-
 
 - Soil data saves automatically with your savegame — no manual export required.

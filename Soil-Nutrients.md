@@ -7,7 +7,7 @@ The mod tracks five properties per field. All values are stored independently fo
 ## Nitrogen (N)
 
 **Scale:** 0–100  
-**Starting default:** 40  
+**Starting default:** 50  
 **Status thresholds:** Poor < 30 · Fair 30–50 · Good > 50
 
 Nitrogen is the most mobile nutrient — it depletes fastest at harvest and leaches most heavily in rain. Most crops have a high nitrogen demand. Legumes (soybean, peas, beans) have an elevated N entry in the extraction table because they compensate for biological fixation in aggregate.
@@ -19,7 +19,7 @@ Nitrogen is the most mobile nutrient — it depletes fastest at harvest and leac
 ## Phosphorus (P)
 
 **Scale:** 0–100  
-**Starting default:** 30  
+**Starting default:** 33  
 **Status thresholds:** Poor < 25 · Fair 25–45 · Good > 45
 
 Phosphorus binds tightly to soil particles and leaches very slowly in rain. It depletes primarily through crop harvest. Root and tuber crops have moderate P demand; oilseeds (canola) have the highest.
@@ -31,7 +31,7 @@ Phosphorus binds tightly to soil particles and leaches very slowly in rain. It d
 ## Potassium (K)
 
 **Scale:** 0–100  
-**Starting default:** 35  
+**Starting default:** 38  
 **Status thresholds:** Poor < 20 · Fair 20–40 · Good > 40
 
 Potassium is critical for root and tuber crops. Potato and sugar beet have extreme K demand — expect significant depletion per harvest. K leaches at a moderate rate in rain.

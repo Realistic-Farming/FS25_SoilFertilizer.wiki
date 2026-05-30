@@ -15,6 +15,8 @@ Type `soilfertility` for a quick list of all commands.
 | `SoilShowSettings` | Print all current settings values |
 | `SoilFieldInfo <fieldId>` | Show full soil data for a specific field (e.g. `SoilFieldInfo 3`) |
 | `SoilFieldForecast <fieldId>` | Show urgency score and primary deficiency for a field — same ranking used by the Treatment Plan tab |
+| `SoilListFields` | List all tracked fields with their current N/P/K/pH/OM values |
+| `SoilPFDump` | Dump Precision Farming detection state to log (useful for diagnosing unexpected PF conflicts) |
 
 ---
 
@@ -48,6 +50,7 @@ Type `soilfertility` for a quick list of all commands.
 | Command | Description |
 |---------|-------------|
 | `SoilSaveData` | Force save soil data to `soilData.xml` immediately |
+| `SoilDrainVehicle` | Drain all custom fertilizer fill types from the current vehicle and attached implements (50% value refunded to farm account) |
 | `SoilDebug` | Toggle debug mode (verbose logging in `log.txt`) |
 
 ---

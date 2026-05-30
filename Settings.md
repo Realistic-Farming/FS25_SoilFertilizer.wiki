@@ -32,6 +32,7 @@ Controls the core soil simulation. These settings are **server-authoritative** i
 | **Seasonal Effects** | On | Spring N boost (+0.03/day) and fall N loss (−0.02/day) |
 | **Rain Effects** | On | Rain leaches N and K; slightly acidifies pH over time |
 | **Plowing Bonus** | On | Deep plowing mixes organic matter and gives a small OM/pH boost |
+| **Residue Incorporation** | On | Working post-harvest stubble back into soil releases nutrients and OM from decomposing straw; each tillage type has its own incorporation efficiency |
 | **Weed Pressure** | On | Tracks per-field weed density; apply herbicide to reduce (max −30% yield) |
 | **Pest Pressure** | On | Tracks insect pressure; apply insecticide to reduce (max −20% yield) |
 | **Disease Pressure** | On | Tracks fungal disease; apply fungicide to reduce (max −25% yield) |

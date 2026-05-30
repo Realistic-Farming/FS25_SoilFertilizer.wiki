@@ -37,6 +37,7 @@ Each row represents one field, sorted by urgency — fields that need the most a
 | **OM** | Organic matter percentage, color-coded |
 | **Weed / Pest** | Pressure scores (0–100%) — shown when respective settings are on |
 | **Last Crop** | Most recently harvested crop on this field |
+| **Rotation** | Rotation status — *Legume Bonus*, *Fatigue: Same Crop*, or *Rotation: OK* |
 | **Status** | Overall health badge — worst-case across N/P/K/pH/OM/weed/pest/disease |
 
 **Color coding:**

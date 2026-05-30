@@ -38,10 +38,11 @@ This means it is safe to join mid-game or even immediately after the server star
 
 ## Dedicated servers
 
-Dedicated servers run the full soil simulation without any GUI or HUD overhead:
+Dedicated servers are fully supported. The entire soil simulation runs server-side without any GUI or HUD overhead:
 
 - No settings UI is created server-side
 - No HUD or soil report dialog is instantiated
+- The **minimap heatmap layer** (soil overlay on the in-game map) is client-only — it is automatically disabled on dedicated servers and does not generate any overhead or error output
 - Console commands still work for server admins (see [[Console Commands]])
 - Soil data **and settings** save and reload correctly across server restarts
 

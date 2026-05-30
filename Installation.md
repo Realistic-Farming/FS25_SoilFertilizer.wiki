@@ -5,6 +5,9 @@
 - Farming Simulator 2025 (any version)
 - No other mods required — the mod is fully standalone
 
+> [!WARNING]
+> **Not compatible with Precision Farming (FS25_precisionFarming).** If Precision Farming is active in your mod manager, this mod will detect it at startup and automatically disable itself with an on-screen dialog. You must choose one or the other. If PF is installed but disabled in the mod manager, this mod will run normally.
+
 ## Installing from ModHub / KingMods
 
 1. Find **Realistic Soil & Fertilizer** in the ModHub or KingMods
@@ -33,7 +36,7 @@ You should see a status printout showing `Enabled: true` and the current difficu
 
 - The mod works the same way in multiplayer — install it on the server and on all clients
 - Settings are controlled by the server admin; clients cannot change them
-- Dedicated servers run the full simulation without any GUI overhead — see [[Multiplayer and Dedicated Servers]]
+- Dedicated servers are fully supported — the full simulation runs without any GUI overhead; see [[Multiplayer and Dedicated Servers]]
 
 ## Updating
 
