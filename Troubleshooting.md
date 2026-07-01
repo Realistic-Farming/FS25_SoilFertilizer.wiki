@@ -15,32 +15,32 @@ Search for `[Soil Fertilizer]` and look for `ERROR` or `WARNING` lines. You can 
 
 ### HUD does not appear
 
-1. Press **J** to toggle — it may simply be hidden
+1. Bind and press **Toggle Soil HUD** (Options → Controls → Mods) - the HUD may simply be toggled off
 2. Check that **Show HUD** is enabled in Settings (ESC → Settings → Soil & Fertilizer)
-3. If you are a client in multiplayer, wait a few seconds after joining — the full sync may still be in progress
+3. If you are a client in multiplayer, wait a few seconds after joining - the full sync may still be in progress
 4. Check `log.txt` for any `HUD` or `SoilHUD` error lines
 
 ---
 
 ### Settings panel shows raw key names (e.g. `sf_diff_1` instead of "Simple")
 
-This is a translation resolution issue. Make sure you are running version **1.3.2.0 or later** — this was fixed in that release.
+This is a translation resolution issue. Make sure you are running version **1.3.2.0 or later** - this was fixed in that release.
 
 ---
 
-### Soil report (K key) does not open
+### Soil page does not open from the menu
 
-1. You must be on foot — the K binding is registered in the PLAYER input context
-2. If you recently got out of a vehicle, wait 1–2 seconds for the input context to switch
-3. Check `log.txt` for any `SoilReportDialog` errors
+1. Open the in-game menu (**ESC**) and look for the **Soil & Fertilizer** tab in the tab bar
+2. If the tab is missing, the page failed to register - check `log.txt` for `SoilPDAScreen` errors
+3. The tab is added a moment after the save loads; if you opened the menu very early, close and reopen it
 
 ---
 
-### No field data in HUD — "no field detected"
+### No field data in HUD - "no field detected"
 
 - You may be standing between fields or in a road/forest area not covered by any field polygon
 - Move toward the center of the field and wait a moment for the field scan
-- On large maps the field scan runs in the background — data may not be available for the first 10–30 seconds after load
+- On large maps the field scan runs in the background - data may not be available for the first 10–30 seconds after load
 
 ---
 
@@ -48,7 +48,7 @@ This is a translation resolution issue. Make sure you are running version **1.3.
 
 1. Check that **Fertility System** is enabled in Settings
 2. Check that **Nutrient Cycles** is enabled
-3. Check `log.txt` for `[Soil Fertilizer] Harvest:` lines — if none appear, the harvest hook may not be firing
+3. Check `log.txt` for `[Soil Fertilizer] Harvest:` lines - if none appear, the harvest hook may not be firing
 4. Run `SoilDebug` in console and harvest again to see verbose output
 
 ---
@@ -56,14 +56,14 @@ This is a translation resolution issue. Make sure you are running version **1.3.
 ### Nutrients not restoring when fertilizing
 
 1. Check that the fill type you are using is recognized (see [[Fertilizer Types]])
-2. Custom fill types from equipment mods may not be in the profile table — check `log.txt` for `unknown fill type` warnings
+2. Custom fill types from equipment mods may not be in the profile table - check `log.txt` for `unknown fill type` warnings
 3. Check `SoilFieldInfo <fieldId>` before and after to confirm the values changed
 
 ---
 
 ### Multiplayer: client settings do not match server
 
-1. Disconnect and reconnect — the full sync runs on join with up to 3 retry attempts
+1. Disconnect and reconnect - the full sync runs on join with up to 3 retry attempts
 2. On the server, run `SoilShowSettings` and compare with the client's `soilStatus` output
 3. If there is a persistent mismatch, open an issue with both log files
 
@@ -72,8 +72,8 @@ This is a translation resolution issue. Make sure you are running version **1.3.
 ### Dedicated server: mod not initializing
 
 1. Confirm the mod zip is in the server's mods folder
-2. Check the server log for `[Soil Fertilizer] Initializing...` — if absent, the mod did not load
-3. The GUI is intentionally disabled on dedicated servers — `GUI initialization skipped` in the log is normal
+2. Check the server log for `[Soil Fertilizer] Initializing...` - if absent, the mod did not load
+3. The GUI is intentionally disabled on dedicated servers - `GUI initialization skipped` in the log is normal
 4. Run `soilStatus` from the server console to confirm the mod is running
 
 ---
@@ -84,21 +84,21 @@ The mod hooks `FSCareerMissionInfo:saveToXMLFile` to write `soilData.xml`. If sa
 
 1. Check `log.txt` for `soil data NOT saved` or `save hook` warnings
 2. Confirm the savegame directory is writable
-3. In multiplayer, only the server saves soil data — clients do not write `soilData.xml`
+3. In multiplayer, only the server saves soil data - clients do not write `soilData.xml`
 
 ---
 
-### AI helper with "Buy fertilizer" — tank never fills / money not deducted
+### AI helper with "Buy fertilizer" - tank never fills / money not deducted
 
 **Fixed in v1.8.1.0.** If you are on an older version, update to v1.8.1.0 or later.
 
-The helper's BUY mode hook had a shifted function signature that prevented the intercept from ever firing — the helper would spray as if it had unlimited product, but no money was deducted and the fill level was never correctly tracked.
+The helper's BUY mode hook had a shifted function signature that prevented the intercept from ever firing - the helper would spray as if it had unlimited product, but no money was deducted and the fill level was never correctly tracked.
 
 If you see this on v1.8.1.0+, check:
 
 1. Confirm the AI job is set to "Buy" as the fertilizer source (not "Own supply")
 2. Check `log.txt` for any `BuyMode` or `addFillUnitFillLevel` error lines with `SoilDebug` enabled
-3. Open an issue with the helper type (vehicle + implement) — the backup path in the sprayer hook should catch all cases, but some unusual vehicle setups may need adjustment
+3. Open an issue with the helper type (vehicle + implement) - the backup path in the sprayer hook should catch all cases, but some unusual vehicle setups may need adjustment
 
 ---
 
@@ -106,7 +106,7 @@ If you see this on v1.8.1.0+, check:
 
 **Fixed in v1.8.1.0.** Update to v1.8.1.0 or later.
 
-On older versions, the ownership check was comparing against the wrong ID type (field index vs farmland ID), so every field silently passed the filter. After updating, open the PDA (Shift+P), go to the Fields tab, and toggle the filter button in the footer bar — only fields you own should appear.
+On older versions, the ownership check was comparing against the wrong ID type (field index vs farmland ID), so every field silently passed the filter. After updating, open the in-game menu (ESC) → Soil & Fertilizer tab → Farm Overview, and toggle the filter button in the footer bar - only fields you own should appear.
 
 ---
 
@@ -118,7 +118,7 @@ On older versions, the ownership check was comparing against the wrong ID type (
 
 ### Log shows `attempt to call a nil value` in the update loop / simulation stops
 
-**Fixed in v1.8.1.0.** On older versions, if `NetworkEvents.lua` failed to load for any reason, three call sites in the update loop would throw a nil-call error and halt the simulation — nutrients would stop depleting and fertilizer effects would stop applying for the rest of the session.
+**Fixed in v1.8.1.0.** On older versions, if `NetworkEvents.lua` failed to load for any reason, three call sites in the update loop would throw a nil-call error and halt the simulation - nutrients would stop depleting and fertilizer effects would stop applying for the rest of the session.
 
 After updating, if you still see nil-call errors tagged `[Soil Fertilizer]` in the log:
 
@@ -148,7 +148,7 @@ If you have PF installed but disabled in the mod manager, this mod will run norm
 **Fixed in v2.2.5.0.** On older versions, there were two causes:
 
 1. If the mod had been previously disabled (via the Enable Mod toggle), the version dialog would not appear even after re-enabling. Fixed.
-2. If a crash occurred during mod initialization, the dialog was suppressed along with any other startup UI. Fixed — the dialog now appears independently of init errors.
+2. If a crash occurred during mod initialization, the dialog was suppressed along with any other startup UI. Fixed - the dialog now appears independently of init errors.
 
 After updating to v2.2.5.0, the dialog will appear on the next load. If it still does not appear, check `log.txt` for `[Soil Fertilizer]` error lines.
 
@@ -156,7 +156,7 @@ After updating to v2.2.5.0, the dialog will appear on the next load. If it still
 
 ## Reporting a bug
 
-Please open an issue at [GitHub Issues](https://github.com/TheCodingDad-TisonK/FS25_SoilFertilizer/issues) and include:
+Please open an issue at [GitHub Issues](https://github.com/Realistic-Farming/FS25_SoilFertilizer/issues) and include:
 
 - Your `log.txt` (filtered for `[Soil Fertilizer]` lines)
 - Mod version (visible in Mod Manager)
@@ -172,7 +172,7 @@ Please open an issue at [GitHub Issues](https://github.com/TheCodingDad-TisonK/F
 After updating, settings persist correctly across server restarts. If you still see defaults after restarting:
 
 1. Make sure your server is running v1.9.9.3 or later
-2. Change at least one setting from the Admin panel or console — this triggers a fresh save to the correct path
+2. Change at least one setting from the Admin panel or console - this triggers a fresh save to the correct path
 3. Restart and confirm settings persist with `SoilShowSettings`
 
 ---

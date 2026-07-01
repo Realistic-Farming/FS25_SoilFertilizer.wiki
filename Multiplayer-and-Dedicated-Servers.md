@@ -19,7 +19,7 @@ The mod is fully multiplayer-compatible. All soil simulation runs on the server;
 
 - Only the **server admin (master user)** can change simulation settings (difficulty, nutrient cycles, rain effects, etc.)
 - Non-admin players can view settings but cannot change them
-- When an admin changes a setting, it syncs instantly to **all** connected clients — including the admin's own panel
+- When an admin changes a setting, it syncs instantly to **all** connected clients - including the admin's own panel
 - HUD display settings (position, color theme, font size, transparency) are per-player and never synced
 
 ---
@@ -32,7 +32,7 @@ When a client connects, the mod automatically requests a full sync from the serv
 2. Server responds with all settings + all field data (streamed in batches of 32 fields to avoid freezes on large maps)
 3. If the server's soil system is still initializing, the client retries up to 3 times (5-second intervals)
 
-This means it is safe to join mid-game or even immediately after the server starts — the retry handler covers any race conditions.
+This means it is safe to join mid-game or even immediately after the server starts - the retry handler covers any race conditions.
 
 ---
 
@@ -42,7 +42,7 @@ Dedicated servers are fully supported. The entire soil simulation runs server-si
 
 - No settings UI is created server-side
 - No HUD or soil report dialog is instantiated
-- The **minimap heatmap layer** (soil overlay on the in-game map) is client-only — it is automatically disabled on dedicated servers and does not generate any overhead or error output
+- The **minimap heatmap layer** (soil overlay on the in-game map) is client-only - it is automatically disabled on dedicated servers and does not generate any overhead or error output
 - Console commands still work for server admins (see [[Console Commands]])
 - Soil data **and settings** save and reload correctly across server restarts
 
@@ -59,13 +59,13 @@ SoilShowSettings
 
 Changes made via console on a dedicated server broadcast to all connected clients automatically.
 
-Alternatively, connect as an admin via a client and use the **Shift+O → Admin** panel — changes are synced to all clients including the server.
+Alternatively, connect as an admin via a client and use the **Soil Settings panel → Admin** (bind **Open Soil Settings** in Controls → Mods, suggested Shift+O) - changes are synced to all clients including the server.
 
 ---
 
 ## Data saved server-side only
 
-In multiplayer, only the server writes `soilData.xml`. Clients do not save soil data locally — they always receive the authoritative state from the server on join.
+In multiplayer, only the server writes `soilData.xml`. Clients do not save soil data locally - they always receive the authoritative state from the server on join.
 
 ---
 

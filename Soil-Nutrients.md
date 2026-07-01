@@ -10,7 +10,7 @@ The mod tracks five properties per field. All values are stored independently fo
 **Starting default:** 50  
 **Status thresholds:** Poor < 30 · Fair 30–50 · Good > 50
 
-Nitrogen is the most mobile nutrient — it depletes fastest at harvest and leaches most heavily in rain. Most crops have a high nitrogen demand. Legumes (soybean, peas, beans) have an elevated N entry in the extraction table because they compensate for biological fixation in aggregate.
+Nitrogen is the most mobile nutrient - it depletes fastest at harvest and leaches most heavily in rain. Most crops have a high nitrogen demand. Legumes (soybean, peas, beans) have an elevated N entry in the extraction table because they compensate for biological fixation in aggregate.
 
 **How to raise it:** liquid fertilizer, solid granular, manure, slurry, UAN-28, UAN-32, anhydrous ammonia, urea, AMS
 
@@ -34,7 +34,7 @@ Phosphorus binds tightly to soil particles and leaches very slowly in rain. It d
 **Starting default:** 38  
 **Status thresholds:** Poor < 20 · Fair 20–40 · Good > 40
 
-Potassium is critical for root and tuber crops. Potato and sugar beet have extreme K demand — expect significant depletion per harvest. K leaches at a moderate rate in rain.
+Potassium is critical for root and tuber crops. Potato and sugar beet have extreme K demand - expect significant depletion per harvest. K leaches at a moderate rate in rain.
 
 **How to raise it:** liquid fertilizer, solid granular, potash (0-0-60), slurry, digestate
 
@@ -46,7 +46,7 @@ Potassium is critical for root and tuber crops. Potato and sugar beet have extre
 **Starting default:** 6.0  
 **Optimal range:** 6.5–7.0
 
-pH measures soil acidity. Most crops perform best in the 6.5–7.0 range. Rain slowly acidifies soil over time. Below 5.5 is considered poor. pH does not recover on its own — it requires lime application.
+pH measures soil acidity. Most crops perform best in the 6.5–7.0 range. Rain slowly acidifies soil over time. Below 5.5 is considered poor. pH does not recover on its own - it requires lime application.
 
 **How to raise it:** lime (dry), liquid lime  
 **Natural drift:** rain acidifies soil gradually; pH also drifts slowly toward neutral (6.5–7.0) on its own at a rate of 0.01 per day

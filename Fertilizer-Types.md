@@ -10,12 +10,12 @@ Custom liquid fertilizers are available as purchasable IBC liquid tanks at in-ga
 
 | Fill type | N | P | K | pH | OM | Best use |
 |-----------|---|---|---|----|----|----------|
-| Liquid Fertilizer | 0.50 | 0.21 | 0.33 | — | — | General balanced top-dressing |
-| Fertilizer (solid) | 0.67 | 0.33 | 0.25 | — | — | High N+P, pre-plant broadcast |
-| Manure | 0.25 | 0.17 | 0.29 | — | +0.05 | Organic; builds OM over time |
-| Slurry (Liquid Manure) | 0.33 | 0.17 | 0.42 | — | +0.03 | High K, liquid organic |
-| Digestate | 0.42 | 0.18 | 0.46 | — | +0.04 | Biogas byproduct; high K |
-| Lime | — | — | — | +0.4 | — | pH correction only |
+| Liquid Fertilizer | 0.50 | 0.21 | 0.33 | - | - | General balanced top-dressing |
+| Fertilizer (solid) | 0.67 | 0.33 | 0.25 | - | - | High N+P, pre-plant broadcast |
+| Manure | 0.25 | 0.17 | 0.29 | - | +0.05 | Organic; builds OM over time |
+| Slurry (Liquid Manure) | 0.33 | 0.17 | 0.42 | - | +0.03 | High K, liquid organic |
+| Digestate | 0.42 | 0.18 | 0.46 | - | +0.04 | Biogas byproduct; high K |
+| Lime | - | - | - | +0.4 | - | pH correction only |
 
 ---
 
@@ -58,6 +58,7 @@ Custom liquid fertilizers are available as purchasable IBC liquid tanks at in-ga
 |-----------|---|---|---|-------|
 | Urea | 0.95 | 0 | 0 | 46-0-0 dry granular |
 | AMS | 0.46 | 0 | 0 | 21-0-0-24S ammonium sulphate |
+| AN (Ammonium Nitrate) | 0.71 | 0 | 0 | 34-0-0 dry granular; fast-acting nitrate N |
 
 ### Phosphorus & potassium sources
 
@@ -66,7 +67,7 @@ Custom liquid fertilizers are available as purchasable IBC liquid tanks at in-ga
 | MAP | 0.30 | 1.41 | 0 | 11-52-0; highest P per litre |
 | DAP | 0.49 | 1.26 | 0 | 18-46-0; high P with some N |
 | Potash | 0 | 0 | 1.63 | 0-0-60 muriate of potash; K only |
-| Polifoska 6-20-30 | compound | +4N | +21P | +50K ppm/ha @ 250 kg/ha — compound NPK |
+| Polifoska 6-20-30 | compound | +4N | +21P | +50K ppm/ha @ 250 kg/ha - compound NPK |
 
 ### Organic & slow-release
 
@@ -81,12 +82,12 @@ Custom liquid fertilizers are available as purchasable IBC liquid tanks at in-ga
 
 | Fill type | pH effect | OM | Notes |
 |-----------|-----------|-----|-------|
-| Lime (base game) | +0.4 | — | Strongest per-litre pH correction |
-| Liquid Lime | +0.3 | — | Slightly weaker per volume than dry |
+| Lime (base game) | +0.4 | - | Strongest per-litre pH correction |
+| Liquid Lime | +0.3 | - | Slightly weaker per volume than dry |
 | Gypsum | −0.10 | +low | Lowers pH; corrects alkaline soil; minor OM gain |
 
 > [!NOTE]
-> Gypsum **lowers** pH — use it for alkaline fields (pH > 7.5). Lime **raises** pH — use it for acidic fields (pH < 6.0).
+> Gypsum **lowers** pH - use it for alkaline fields (pH > 7.5). Lime **raises** pH - use it for acidic fields (pH < 6.0).
 
 ---
 
@@ -99,7 +100,7 @@ Applying nitrogen-rich fertilizer above 1.25× the base application rate risks b
 | > 1.25× | Probabilistic burn: −0.15 pH, −5 N |
 | ≥ 1.50× | Guaranteed burn every application: −0.30 pH, −12 N |
 
-Adjust the application rate using **SF Rate Up / Rate Down** key bindings while in a vehicle. The Auto-Rate Control feature automatically targets optimal nutrient levels and avoids burn risk.
+Adjust the application rate with the **Increase / Decrease Fertilizer Rate** actions while in a vehicle (these ship unbound - bind them in Options → Controls → Mods). The Auto-Rate Control feature automatically targets optimal nutrient levels and avoids burn risk.
 
 ---
 
@@ -119,4 +120,4 @@ See [[Field Health System]] for details on pressure scores, penalties, and recov
 
 ## Unknown / multifruit fill types
 
-Fertilizer types not listed above are not recognized and will have no effect on soil. If you are using a custom equipment mod that adds new fill types, open a [GitHub issue](https://github.com/TheCodingDad-TisonK/FS25_SoilFertilizer/issues) and we can add a profile for it.
+Fertilizer types not listed above are not recognized and will have no effect on soil. If you are using a custom equipment mod that adds new fill types, open a [GitHub issue](https://github.com/Realistic-Farming/FS25_SoilFertilizer/issues) and we can add a profile for it.

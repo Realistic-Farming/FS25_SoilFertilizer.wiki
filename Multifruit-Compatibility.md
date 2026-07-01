@@ -6,7 +6,7 @@ The mod fully supports multifruit maps and custom crop types added by other mods
 
 ## How it works
 
-At harvest, the mod looks up the crop being harvested by name in its extraction table (`CROP_EXTRACTION` in `Constants.lua`). If the crop name is recognized, it uses that crop's specific N/P/K depletion rates. If the crop name is **not** recognized — as is the case with any custom multifruit crop — it falls through to a balanced fallback profile:
+At harvest, the mod looks up the crop being harvested by name in its extraction table (`CROP_EXTRACTION` in `Constants.lua`). If the crop name is recognized, it uses that crop's specific N/P/K depletion rates. If the crop name is **not** recognized - as is the case with any custom multifruit crop - it falls through to a balanced fallback profile:
 
 | Fallback rate | Per 1,000 litres harvested |
 |--------------|---------------------------|
@@ -14,7 +14,7 @@ At harvest, the mod looks up the crop being harvested by name in its extraction 
 | P | 0.09 |
 | K | 0.17 |
 
-This matches a moderate cereal crop (between wheat and barley). No custom crop is silently free — every harvest depletes nutrients.
+This matches a moderate cereal crop (between wheat and barley). No custom crop is silently free - every harvest depletes nutrients.
 
 ---
 
@@ -57,7 +57,7 @@ The following base-game crops have individually tuned extraction rates:
 
 ## Requesting a profile for a specific crop
 
-If you use a multifruit map with common crops (hemp, spelt, oats, etc.) and want accurate extraction rates rather than the fallback, open a [GitHub issue](https://github.com/TheCodingDad-TisonK/FS25_SoilFertilizer/issues) with the crop name and we will add it to `Constants.lua`. Community PRs are also always welcome.
+If you use a multifruit map with common crops (hemp, spelt, oats, etc.) and want accurate extraction rates rather than the fallback, open a [GitHub issue](https://github.com/Realistic-Farming/FS25_SoilFertilizer/issues) with the crop name and we will add it to `Constants.lua`. Community PRs are also always welcome.
 
 ---
 
